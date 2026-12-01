@@ -1,36 +1,24 @@
+{% set s = strings[lang] %}
+{% include "partials/links.njk" %}
 <header class="site-header">
-  <div class="container nav-inner">
-    <a href="/{{ lang }}/" class="brand">
-      <span class="brand-name">Enes Şaşmaz</span>
-      <span class="brand-dot"></span>
-    </a>
+  <div class="wrap nav-inner">
+    <a href="/{{ lang }}/" class="brand">Enes Şaşmaz</a>
 
-    <nav class="nav-links" aria-label="Main">
-      {% set s = strings[lang] %}
-      {% if lang == 'tr' %}
-        <a href="/tr/hakkimda/" class="{% if page.url == '/tr/hakkimda/' %}active{% endif %}">{{ s.nav.about }}</a>
-        <a href="/tr/hizmetler/" class="{% if page.url == '/tr/hizmetler/' %}active{% endif %}">{{ s.nav.services }}</a>
-        <a href="/tr/referanslar/" class="{% if page.url == '/tr/referanslar/' %}active{% endif %}">{{ s.nav.clients }}</a>
-        <a href="/tr/blog/" class="{% if '/tr/blog' in page.url %}active{% endif %}">{{ s.nav.blog }}</a>
-        <a href="/tr/iletisim/" class="{% if page.url == '/tr/iletisim/' %}active{% endif %}">{{ s.nav.contact }}</a>
-      {% else %}
-        <a href="/en/about/" class="{% if page.url == '/en/about/' %}active{% endif %}">{{ s.nav.about }}</a>
-        <a href="/en/services/" class="{% if page.url == '/en/services/' %}active{% endif %}">{{ s.nav.services }}</a>
-        <a href="/en/clients/" class="{% if page.url == '/en/clients/' %}active{% endif %}">{{ s.nav.clients }}</a>
-        <a href="/en/blog/" class="{% if '/en/blog' in page.url %}active{% endif %}">{{ s.nav.blog }}</a>
-        <a href="/en/contact/" class="{% if page.url == '/en/contact/' %}active{% endif %}">{{ s.nav.contact }}</a>
-      {% endif %}
-
-
-      <span class="lang-switch" aria-label="Language">
-        <a href="{{ trUrl or '/tr/' }}" class="{% if lang == 'tr' %}active{% endif %}">TR</a>
-        <span>/</span>
-        <a href="{{ enUrl or '/en/' }}" class="{% if lang == 'en' %}active{% endif %}">EN</a>
-      </span>
-    </nav>
-
-    <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+    <button class="nav-toggle" aria-label="{% if lang == 'tr' %}Menü{% else %}Menu{% endif %}" aria-expanded="false" aria-controls="nav-links">
       <span></span><span></span><span></span>
     </button>
+
+    <nav class="nav-links" id="nav-links" aria-label="{% if lang == 'tr' %}Ana menü{% else %}Main{% endif %}">
+      <a href="{{ L.about }}"{% if page.url == L.about %} aria-current="page"{% endif %}>{{ s.nav.about }}</a>
+      <a href="{{ L.services }}"{% if page.url == L.services %} aria-current="page"{% endif %}>{{ s.nav.services }}</a>
+      <a href="{{ L.clients }}"{% if page.url == L.clients %} aria-current="page"{% endif %}>{{ s.nav.clients }}</a>
+      <a href="{{ L.blog }}"{% if L.blog in page.url %} aria-current="page"{% endif %}>{{ s.nav.blog }}</a>
+      <a href="{{ L.contact }}"{% if page.url == L.contact %} aria-current="page"{% endif %}>{{ s.nav.contact }}</a>
+
+      <span class="lang-switch">
+        <a href="{{ trUrl or '/tr/' }}" lang="tr" hreflang="tr"{% if lang == 'tr' %} aria-current="true"{% endif %}>TR</a>
+        <a href="{{ enUrl or '/en/' }}" lang="en" hreflang="en"{% if lang == 'en' %} aria-current="true"{% endif %}>EN</a>
+      </span>
+    </nav>
   </div>
 </header>

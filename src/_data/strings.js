@@ -6,75 +6,89 @@ module.exports = {
       services: "Hizmetler",
       clients: "Referanslar",
       blog: "Blog",
-      contact: "İletişim",
+      contact: "İletişim"
     },
     cta: {
-      contactMe: "İletişime Geç",
-      seeWork: "Çalışmalarımı Gör",
-      downloadCv: "CV'yi İndir",
-      readMore: "Devamını Oku",
-      sendMessage: "Mesaj Gönder",
-      back: "← Geri"
+      contactMe: "İletişime geç",
+      seeWork: "Tüm projeleri gör",
+      downloadCv: "CV'yi indir (PDF)",
+      allServices: "Hizmetlerin ayrıntısı",
+      allPosts: "Tüm yazılar",
+      sendMessage: "Mesajı gönder",
+      back: "Geri:"
     },
     home: {
-      heroEyebrow: "SAP & Microsoft BI",
-      pillars: [
-        { title: "Derin SAP Uzmanlığı", text: "BW, BO, Datasphere, HANA, Data Services ve SAC üzerinde uçtan uca tecrübe." },
-        { title: "Microsoft BI Hakimiyeti", text: "Power BI, Fabric, DAX, RLS, Azure Synapse ile modern veri platformları." },
-        { title: "15+ Kurumsal Müşteri", text: "Türkiye ve Avrupa'da büyük ölçekli holdinglere ve uluslararası gruplara hizmet." }
-      ],
-      techTitle: "Teknoloji Yetkinliği",
-      techSubtitle: "SAP ekosistemi ve Microsoft veri platformları arasında uzmanlaşmış araç seti.",
-      techSapLabel: "SAP",
-      techMsLabel: "Microsoft",
-      techOtherLabel: "Diğer",
-      servicesTitle: "Hizmetlerim",
-      servicesSubtitle: "SAP'tan Microsoft BI'a kadar tüm spektrumda danışmanlık.",
-      clientsTitle: "Birlikte Çalıştığım Kurumlar",
-      clientsSubtitle: "Türkiye'nin önde gelen holdinglerinden Avrupa'nın global gruplarına kadar.",
-      latestPostsTitle: "Son Yazılar",
-      contactCta: "Bir projeniz mi var? Konuşalım."
+      heroName: "Enes Şaşmaz, veri platformu mühendisi, İstanbul",
+      heroTitle: "Kurumsal raporlamayı SAP'den Microsoft Fabric'e taşıyorum, sonra platformu ayakta tutuyorum.",
+      heroText: "2021'den beri dokuz sektörde 15'ten fazla kurumla çalıştım. Bir yanda SAP BW, Datasphere ve SAC, diğer yanda Fabric, Power BI ve Snowflake: iki tarafı da modelleyecek kadar iyi tanıyorum.",
+      pipelineTitle: "Kaynaktan rapora, çalıştığım araçlar",
+      workTitle: "Seçilmiş işler",
+      workText: "Hepsi gerçek müşteri projeleri. Tam liste, roller ve tarihlerle Referanslar sayfasında.",
+      servicesTitle: "Ne yapıyorum",
+      servicesText: "Tek bir raporla da, bütün platformla da ilgilenebilirim.",
+      clientsTitle: "Çalıştığım kurumlar",
+      clientsText: "Türkiye, İsviçre ve Mısır'dan üretim, perakende, sağlık, lojistik ve hızlı tüketim şirketleri.",
+      latestPostsTitle: "Yazılar",
+      contactTitle: "Bir veri platformu ya da geçiş projesi mi var?",
+      contactText: "Ne üzerinde çalıştığınızı yazın, bir iş günü içinde dönerim."
     },
     about: {
       title: "Hakkımda",
-      experienceTitle: "Profesyonel Geçmiş",
-      certsTitle: "Sertifikalar",
+      bio: [
+        "İstanbul'da yaşayan bir veri platformu mühendisiyim. 2021'de SQL Server ve SAP BW üzerinde rapor geliştiren bir BI analisti olarak başladım; zamanla katmanlarda aşağı indim: SAP Datasphere ve BW/4HANA'da modelleme, SAP Data Services ve Snowflake ile ETL, son yıllarda da Microsoft Fabric'te lakehouse, warehouse ve semantic model.",
+        "İşimin çoğu iki ekosistemin birleştiği yerde geçiyor. SAP kullanan şirketler raporlarını Power BI'da görmek istiyor; veriyi taşıyacak, modeli yeniden kuracak ve bir rakamın neden değiştiğini finans ekibine anlatacak kadar iki tarafı da biliyorum.",
+        "Ocak 2026'dan beri IBSS üzerinden Straumann Group'un Data & Analytics platformunun yöneticisiyim ve uluslararası bir ekiple İngilizce çalışıyorum. Burada iş rapor geliştirmekten çok ortak bir platformu sağlıklı tutmak: kapasite, gateway, erişim, izleme ve bunlarla gelen destek."
+      ],
+      experienceTitle: "Deneyim",
+      skillsTitle: "Araçlar",
+      skills: [
+        { label: "Microsoft", items: "Fabric (Lakehouse, Warehouse, Dataflow Gen2, notebook, pipeline), Power BI (DAX, Power Query, RLS, DirectQuery, composite model), Azure Synapse, SQL Server" },
+        { label: "SAP", items: "BW/4HANA, Datasphere, HANA, Analytics Cloud, BusinessObjects WEBI, Data Services" },
+        { label: "Diğer", items: "Snowflake, PostgreSQL, Python ve PySpark, Tableau" }
+      ],
+      certsTitle: "Sertifikalar ve eğitimler",
       educationTitle: "Eğitim",
-      education: "Marmara Üniversitesi — İstatistik"
+      education: "Marmara Üniversitesi, İstatistik",
+      languagesTitle: "Diller",
+      languages: "Türkçe (ana dil), İngilizce (günlük çalışma dili)"
     },
     services: {
       title: "Hizmetler",
-      subtitle: "SAP ekosistemi ile Microsoft BI dünyası arasında, deneyimle test edilmiş çözümler.",
-      appliedAt: "Uygulandığı projeler:",
-      ctaTitle: "Hangi hizmete ihtiyacınız olduğundan emin değil misiniz?",
-      ctaText: "İhtiyacınızı dinleyip en uygun yaklaşımı birlikte belirleyelim."
+      subtitle: "SAP ile Microsoft veri platformları arasında, gerçek projelerde denenmiş işler.",
+      appliedAt: "Uygulandığı müşteriler:",
+      ctaTitle: "Hangisine ihtiyacınız olduğundan emin değil misiniz?",
+      ctaText: "Durumu anlatın, uygun yaklaşımı birlikte belirleyelim."
     },
     clients: {
       title: "Referanslar",
-      subtitle: "2021'den bu yana 15'in üzerinde kurumsal projede çalıştım.",
+      subtitle: "2021'den bu yana çalıştığım kurumlar, yaptığım iş ve rolümle birlikte.",
+      client: "Kurum",
       role: "Rol",
-      duration: "Süre",
+      duration: "Dönem",
       project: "Proje"
     },
     contact: {
       title: "İletişim",
-      subtitle: "Projenizi anlatın, 24 saat içinde dönüş yapayım.",
+      subtitle: "Projenizi ya da rolü anlatın, bir iş günü içinde dönerim.",
       formName: "Adınız",
       formEmail: "E-posta",
       formSubject: "Konu",
       formMessage: "Mesajınız",
-      directContact: "Doğrudan İletişim",
+      directContact: "Doğrudan",
+      emailLabel: "E-posta",
+      phoneLabel: "Telefon",
+      locationLabel: "Konum",
       success: "Mesajınız iletildi. En kısa sürede dönüş yapacağım."
     },
     blog: {
       title: "Blog",
-      subtitle: "SAP ve Power BI dünyasından notlar, çözümler ve deneyimler.",
-      empty: "Henüz yazı yayınlanmadı. Yakında burada olacağız.",
+      subtitle: "SAP ve Power BI projelerinden notlar ve çözümler.",
+      empty: "Henüz yazı yok.",
       readingTime: "dk okuma",
       publishedOn: "Yayınlanma"
     },
     footer: {
-      tagline: "SAP & Power BI Danışmanı — İstanbul",
+      tagline: "Veri platformu mühendisi, İstanbul",
       copyright: "Tüm hakları saklıdır."
     }
   },
@@ -85,75 +99,89 @@ module.exports = {
       services: "Services",
       clients: "Clients",
       blog: "Blog",
-      contact: "Contact",
+      contact: "Contact"
     },
     cta: {
-      contactMe: "Get in Touch",
-      seeWork: "See My Work",
-      downloadCv: "Download CV",
-      readMore: "Read More",
-      sendMessage: "Send Message",
-      back: "← Back"
+      contactMe: "Get in touch",
+      seeWork: "See all projects",
+      downloadCv: "Download CV (PDF)",
+      allServices: "Services in detail",
+      allPosts: "All posts",
+      sendMessage: "Send message",
+      back: "Back to"
     },
     home: {
-      heroEyebrow: "SAP & Microsoft BI",
-      pillars: [
-        { title: "Deep SAP Expertise", text: "End-to-end experience across BW, BO, Datasphere, HANA, Data Services and SAC." },
-        { title: "Microsoft BI Mastery", text: "Modern data platforms with Power BI, Fabric, DAX, RLS and Azure Synapse." },
-        { title: "15+ Enterprise Clients", text: "Serving large holdings across Türkiye and global groups across Europe." }
-      ],
-      techTitle: "Tech Stack",
-      techSubtitle: "A toolkit specialized at the intersection of SAP and Microsoft data platforms.",
-      techSapLabel: "SAP",
-      techMsLabel: "Microsoft",
-      techOtherLabel: "Other",
-      servicesTitle: "What I Do",
-      servicesSubtitle: "Consulting across the full spectrum — from SAP to Microsoft BI.",
-      clientsTitle: "Organizations I've Worked With",
-      clientsSubtitle: "From Türkiye's leading holdings to Europe's global groups.",
-      latestPostsTitle: "Latest Posts",
-      contactCta: "Have a project in mind? Let's talk."
+      heroName: "Enes Şaşmaz, data platform engineer, Istanbul",
+      heroTitle: "I move enterprise reporting from SAP to Microsoft Fabric, then keep the platform running.",
+      heroText: "Since 2021 I have worked with more than 15 organisations in nine industries. SAP BW, Datasphere and SAC on one side, Fabric, Power BI and Snowflake on the other: I know both well enough to model in either.",
+      pipelineTitle: "From source to report, the tools I work with",
+      workTitle: "Selected work",
+      workText: "All real client projects. The full list, with roles and dates, is on the Clients page.",
+      servicesTitle: "What I do",
+      servicesText: "I can take on a single report or the whole platform.",
+      clientsTitle: "Organisations I have worked with",
+      clientsText: "Manufacturing, retail, healthcare, logistics and consumer goods companies from Türkiye, Switzerland and Egypt.",
+      latestPostsTitle: "Writing",
+      contactTitle: "Working on a data platform or a migration?",
+      contactText: "Tell me what you are working on and I will reply within one working day."
     },
     about: {
       title: "About",
-      experienceTitle: "Professional Experience",
-      certsTitle: "Certifications",
+      bio: [
+        "I am a data platform engineer based in Istanbul. I started in 2021 as a BI analyst building reports on SQL Server and SAP BW, and over time moved down the stack: modelling in SAP Datasphere and BW/4HANA, ETL with SAP Data Services and Snowflake, and in recent years lakehouses, warehouses and semantic models on Microsoft Fabric.",
+        "Most of my work sits where the two ecosystems meet. Companies that run SAP want their reporting in Power BI; I know both sides well enough to move the data, rebuild the models and explain to finance why a number changed.",
+        "Since January 2026 I have been the platform administrator for Straumann Group's Data & Analytics platform through IBSS, working in English with an international team. There the job is less about building reports and more about keeping a shared platform healthy: capacity, gateways, access, monitoring, and the support that comes with them."
+      ],
+      experienceTitle: "Experience",
+      skillsTitle: "Tools",
+      skills: [
+        { label: "Microsoft", items: "Fabric (Lakehouse, Warehouse, Dataflow Gen2, notebooks, pipelines), Power BI (DAX, Power Query, RLS, DirectQuery, composite models), Azure Synapse, SQL Server" },
+        { label: "SAP", items: "BW/4HANA, Datasphere, HANA, Analytics Cloud, BusinessObjects WEBI, Data Services" },
+        { label: "Other", items: "Snowflake, PostgreSQL, Python and PySpark, Tableau" }
+      ],
+      certsTitle: "Certificates and courses",
       educationTitle: "Education",
-      education: "Marmara University — Statistics"
+      education: "Marmara University, Statistics",
+      languagesTitle: "Languages",
+      languages: "Turkish (native), English (daily working language)"
     },
     services: {
       title: "Services",
-      subtitle: "Battle-tested solutions across the SAP and Microsoft BI ecosystems.",
+      subtitle: "Work between SAP and the Microsoft data platforms, proven on real projects.",
       appliedAt: "Applied at:",
-      ctaTitle: "Not sure which service fits your need?",
-      ctaText: "Tell me about your situation and we'll figure out the right approach together."
+      ctaTitle: "Not sure which one you need?",
+      ctaText: "Describe the situation and we will work out the right approach together."
     },
     clients: {
       title: "Clients",
-      subtitle: "15+ enterprise engagements since 2021.",
+      subtitle: "The organisations I have worked with since 2021, with the project and my role.",
+      client: "Organisation",
       role: "Role",
-      duration: "Duration",
+      duration: "Period",
       project: "Project"
     },
     contact: {
       title: "Contact",
-      subtitle: "Tell me about your project — I'll get back to you within 24 hours.",
+      subtitle: "Tell me about the project or the role and I will reply within one working day.",
       formName: "Your name",
       formEmail: "Email",
       formSubject: "Subject",
       formMessage: "Your message",
-      directContact: "Direct Contact",
-      success: "Your message has been sent. I'll get back to you shortly."
+      directContact: "Direct",
+      emailLabel: "Email",
+      phoneLabel: "Phone",
+      locationLabel: "Location",
+      success: "Your message has been sent. I will get back to you shortly."
     },
     blog: {
       title: "Blog",
-      subtitle: "Notes, solutions and field experience from the SAP and Power BI world.",
-      empty: "No posts published yet. Coming soon.",
+      subtitle: "Notes and solutions from SAP and Power BI projects.",
+      empty: "No posts yet.",
       readingTime: "min read",
       publishedOn: "Published on"
     },
     footer: {
-      tagline: "SAP & Power BI Consultant — Istanbul",
+      tagline: "Data platform engineer, Istanbul",
       copyright: "All rights reserved."
     }
   }

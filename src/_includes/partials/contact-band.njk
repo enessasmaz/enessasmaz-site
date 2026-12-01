@@ -1,0 +1,12 @@
+{% set s = strings[lang] %}
+{% include "partials/links.njk" %}
+<section class="band band-contact">
+  <div class="wrap">
+    <h2>{{ s.home.contactTitle }}</h2>
+    <p>{{ s.home.contactText }}</p>
+    <p class="actions">
+      <a href="{{ L.contact }}" class="btn btn-amber">{{ s.cta.contactMe }}</a>
+      <a href="mailto:{{ site.email }}" class="link-quiet">{{ site.email }}</a>
+    </p>
+  </div>
+</section>

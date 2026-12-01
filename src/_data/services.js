@@ -1,5 +1,34 @@
 module.exports = [
   {
+    slug: "platform-admin",
+    icon: "platform",
+    title: {
+      tr: "Fabric ve Power BI Platform Yönetimi",
+      en: "Fabric and Power BI Platform Administration"
+    },
+    short: {
+      tr: "Ortak bir veri platformunu ayakta tutan işler: kapasite, gateway, erişim, izleme ve destek.",
+      en: "The work that keeps a shared data platform healthy: capacity, gateways, access, monitoring and support."
+    },
+    bullets: {
+      tr: [
+        "Fabric kapasite ve çalışma alanı yönetimi",
+        "On-premises data gateway kurulumu, bakımı ve sadeleştirmesi",
+        "Fabric notebook ve pipeline ile izleme ve uyarı",
+        "Erişim, rol ve lisans yönetimi",
+        "Kullanıcı desteği ve dokümantasyon"
+      ],
+      en: [
+        "Fabric capacity and workspace governance",
+        "On-premises data gateway setup, maintenance and clean-up",
+        "Monitoring and alerting with Fabric notebooks and pipelines",
+        "Access, role and licence management",
+        "User support and documentation"
+      ]
+    },
+    appliedAt: ["straumann"]
+  },
+  {
     slug: "datasphere-sac",
     icon: "datasphere",
     title: {

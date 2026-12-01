@@ -1,0 +1,41 @@
+{% set s = strings[lang] %}
+<section class="page-head">
+  <div class="wrap">
+    <h1>{{ s.clients.title }}</h1>
+    <p>{{ s.clients.subtitle }}</p>
+  </div>
+</section>
+
+<section class="band band-tight">
+  <div class="wrap">
+    <table class="ledger">
+      <thead>
+        <tr>
+          <th scope="col">{{ s.clients.client }}</th>
+          <th scope="col">{{ s.clients.project }}</th>
+          <th scope="col">{{ s.clients.role }}</th>
+          <th scope="col">{{ s.clients.duration }}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for client in clients %}
+        <tr>
+          <th scope="row">
+            <span class="ledger-logo"><img src="{{ client.logo }}" alt="" loading="lazy" width="96" height="40"></span>
+            <span class="ledger-name">{{ client.name }}</span>
+            <span class="quiet">{{ client.country }}</span>
+          </th>
+          <td>
+            <strong>{{ client.project[lang] }}</strong>
+            <p>{{ client.description[lang] }}</p>
+          </td>
+          <td data-label="{{ s.clients.role }}">{{ client.role[lang] }}</td>
+          <td data-label="{{ s.clients.duration }}" class="nowrap">{{ client.duration[lang] }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+{% include "partials/contact-band.njk" %}

@@ -5,7 +5,7 @@ module.exports = {
   phoneRaw: "+905342483307",
   location: {
     tr: "İstanbul, Türkiye",
-    en: "Istanbul, Turkey"
+    en: "Istanbul, Türkiye"
   },
   url: "https://enessasmaz.com",
   social: {
@@ -13,12 +13,12 @@ module.exports = {
     github: "https://github.com/enessasmaz"
   },
   tagline: {
-    tr: "SAP & Power BI Danışmanı",
-    en: "SAP & Power BI Consultant"
+    tr: "Veri Platformu Mühendisi, SAP ve Microsoft Fabric",
+    en: "Data Platform Engineer, SAP and Microsoft Fabric"
   },
   intro: {
-    tr: "SAP ekosistemini Microsoft BI dünyasına bağlıyorum.",
-    en: "Bridging SAP systems to the Microsoft BI ecosystem."
+    tr: "Kurumsal raporlamayı SAP'den Microsoft Fabric ve Power BI'a taşıyor, platformu yayına aldıktan sonra da ayakta tutuyorum.",
+    en: "I move enterprise reporting from SAP to Microsoft Fabric and Power BI, and keep the platform running after go-live."
   },
   cvFile: "/assets/cv/enes-sasmaz-cv.pdf"
 };

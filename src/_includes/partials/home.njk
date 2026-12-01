@@ -1,0 +1,108 @@
+{% set s = strings[lang] %}
+{% include "partials/links.njk" %}
+{% set posts = collections.postsTr if lang == 'tr' else collections.postsEn %}
+
+<section class="hero">
+  <div class="wrap">
+    <p class="hero-name">{{ s.home.heroName }}</p>
+    <h1>{{ s.home.heroTitle }}</h1>
+    <p class="hero-text">{{ s.home.heroText }}</p>
+    <p class="actions">
+      <a href="{{ L.contact }}" class="btn btn-primary">{{ s.cta.contactMe }}</a>
+      <a href="{{ site.cvFile }}" class="link-quiet" download>{{ s.cta.downloadCv }}</a>
+    </p>
+  </div>
+</section>
+
+{% include "partials/pipeline.njk" %}
+
+<section class="band">
+  <div class="wrap split">
+    <header class="split-head">
+      <h2>{{ now.title[lang] }}</h2>
+      <p>{{ now.lead[lang] }}</p>
+    </header>
+    <dl class="split-body points">
+      {% for pt in now.points[lang] %}
+      <div>
+        <dt>{{ pt.h }}</dt>
+        <dd>{{ pt.p }}</dd>
+      </div>
+      {% endfor %}
+    </dl>
+  </div>
+</section>
+
+<section class="band band-ruled">
+  <div class="wrap split">
+    <header class="split-head">
+      <h2>{{ s.home.workTitle }}</h2>
+      <p>{{ s.home.workText }}</p>
+      <p><a href="{{ L.clients }}">{{ s.cta.seeWork }}</a></p>
+    </header>
+    <ul class="split-body work">
+      {% for slug in ["borusan-boru", "elaraby", "esan-eczacibasi", "nestle", "koton"] %}
+      {% set c = clients | bySlug(slug) %}
+      <li>
+        <h3>{{ c.name }}</h3>
+        <p class="work-project">{{ c.project[lang] }}</p>
+        <p>{{ c.description[lang] }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="band band-ruled">
+  <div class="wrap split">
+    <header class="split-head">
+      <h2>{{ s.home.servicesTitle }}</h2>
+      <p>{{ s.home.servicesText }}</p>
+      <p><a href="{{ L.services }}">{{ s.cta.allServices }}</a></p>
+    </header>
+    <ul class="split-body services-brief">
+      {% for service in services %}
+      <li>
+        <h3>{{ service.title[lang] }}</h3>
+        <p>{{ service.short[lang] }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="band band-ruled">
+  <div class="wrap">
+    <header class="stack-head">
+      <h2>{{ s.home.clientsTitle }}</h2>
+      <p>{{ s.home.clientsText }}</p>
+    </header>
+    <ul class="logos">
+      {% for client in clients %}
+      <li><img src="{{ client.logo }}" alt="{{ client.name }}" loading="lazy" width="160" height="64"></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+{% if posts.length %}
+<section class="band band-ruled">
+  <div class="wrap split">
+    <header class="split-head">
+      <h2>{{ s.home.latestPostsTitle }}</h2>
+      <p><a href="{{ L.blog }}">{{ s.cta.allPosts }}</a></p>
+    </header>
+    <ul class="split-body posts">
+      {% for post in posts | limit(3) %}
+      <li>
+        <h3><a href="{{ post.url }}">{{ post.data.title }}</a></h3>
+        <p class="post-date">{{ post.date | formatDate(lang) }}</p>
+        {% if post.data.excerpt %}<p>{{ post.data.excerpt }}</p>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+{% endif %}
+
+{% include "partials/contact-band.njk" %}

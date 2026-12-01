@@ -1,0 +1,18 @@
+{% set s = strings[lang] %}
+<section class="pipeline" aria-labelledby="pipeline-title">
+  <div class="wrap">
+    <h2 id="pipeline-title" class="pipeline-title">{{ s.home.pipelineTitle }}</h2>
+    <div class="flow" aria-hidden="true"><span></span></div>
+    <ol class="stages">
+      {% for st in pipeline %}
+      <li class="stage">
+        <h3>{{ st.stage[lang] }}</h3>
+        <ul>
+          {% set items = st.items[lang] if st.items[lang] else st.items %}
+          {% for it in items %}<li>{{ it }}</li>{% endfor %}
+        </ul>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>

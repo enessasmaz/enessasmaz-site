@@ -10,6 +10,8 @@ module.exports = function(eleventyConfig) {
     });
   });
 
+  eleventyConfig.addFilter("bySlug", (arr, slug) => (arr || []).find((x) => x.slug === slug));
+
   eleventyConfig.addFilter("limit", (arr, n) => arr.slice(0, n));
 
   eleventyConfig.addCollection("postsTr", (api) =>

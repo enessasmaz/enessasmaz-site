@@ -1,0 +1,57 @@
+{% set s = strings[lang] %}
+{% set formName = "contact" if lang == "tr" else "contact-en" %}
+<section class="page-head">
+  <div class="wrap">
+    <h1>{{ s.contact.title }}</h1>
+    <p>{{ s.contact.subtitle }}</p>
+  </div>
+</section>
+
+<section class="band band-tight">
+  <div class="wrap split">
+    <aside class="split-head contact-direct">
+      <h2>{{ s.contact.directContact }}</h2>
+      <dl>
+        <dt>{{ s.contact.emailLabel }}</dt>
+        <dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd>
+        <dt>{{ s.contact.phoneLabel }}</dt>
+        <dd><a href="tel:{{ site.phoneRaw }}">{{ site.phone }}</a></dd>
+        <dt>{{ s.contact.locationLabel }}</dt>
+        <dd>{{ site.location[lang] }}</dd>
+        {% if site.social.linkedin %}
+        <dt>LinkedIn</dt>
+        <dd><a href="{{ site.social.linkedin }}" target="_blank" rel="noopener">{{ site.social.linkedin | replace("https://www.", "") }}</a></dd>
+        {% endif %}
+        {% if site.social.github %}
+        <dt>GitHub</dt>
+        <dd><a href="{{ site.social.github }}" target="_blank" rel="noopener">{{ site.social.github | replace("https://", "") }}</a></dd>
+        {% endif %}
+      </dl>
+    </aside>
+
+    <form class="split-body form" name="{{ formName }}" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="{{ page.url }}?success=1">
+      <p class="form-success" hidden role="status">{{ s.contact.success }}</p>
+      <input type="hidden" name="form-name" value="{{ formName }}">
+      <input type="hidden" name="lang" value="{{ lang }}">
+      <p hidden><label>Bot field: <input name="bot-field"></label></p>
+
+      <div class="field">
+        <label for="name-{{ lang }}">{{ s.contact.formName }}</label>
+        <input type="text" name="name" id="name-{{ lang }}" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="email-{{ lang }}">{{ s.contact.formEmail }}</label>
+        <input type="email" name="email" id="email-{{ lang }}" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="subject-{{ lang }}">{{ s.contact.formSubject }}</label>
+        <input type="text" name="subject" id="subject-{{ lang }}">
+      </div>
+      <div class="field">
+        <label for="message-{{ lang }}">{{ s.contact.formMessage }}</label>
+        <textarea name="message" id="message-{{ lang }}" rows="6" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">{{ s.cta.sendMessage }}</button>
+    </form>
+  </div>
+</section>
