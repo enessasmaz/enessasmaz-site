@@ -7,8 +7,6 @@ module.exports = {
       clients: "Referanslar",
       blog: "Blog",
       contact: "İletişim",
-      direksiyon: "Direksiyon",
-      privateHint: "Giriş gerektirir"
     },
     cta: {
       contactMe: "İletişime Geç",
@@ -88,8 +86,6 @@ module.exports = {
       clients: "Clients",
       blog: "Blog",
       contact: "Contact",
-      direksiyon: "Direksiyon",
-      privateHint: "Login required"
     },
     cta: {
       contactMe: "Get in Touch",
