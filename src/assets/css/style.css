@@ -219,12 +219,12 @@ p { text-wrap: pretty; }
 .form-error a { color: var(--ink); }
 .btn:disabled { opacity: 0.6; cursor: progress; }
 
-.post-cat { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--petrol); }
+.post-cat { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.01em; color: var(--petrol); }
 
 .post-feature { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); background: var(--ink); color: var(--on-ink); border-radius: 14px; overflow: hidden; position: relative; }
 .post-feature::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 6px; background: var(--amber); }
 .post-feature-body { padding: clamp(1.75rem, 4vw, 3.25rem); }
-.post-feature-label { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--amber); }
+.post-feature-label { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.01em; color: var(--amber); }
 .post-feature h2 { font-size: clamp(1.75rem, 3.4vw, 2.625rem); margin-top: 0.875rem; max-width: 22ch; }
 .post-feature h2 a { color: #fff; text-decoration: none; }
 .post-feature h2 a:hover { text-decoration: underline; text-decoration-color: var(--amber); text-decoration-thickness: 2px; }
@@ -336,7 +336,7 @@ p { text-wrap: pretty; }
 /* ---------- Giriş sayfası ---------- */
 .btn-outline { background: var(--surface); color: var(--ink); border: 1px solid var(--line); padding: calc(0.9375rem - 1px) calc(1.375rem - 1px); }
 .btn-outline:hover { border-color: var(--ink); color: var(--ink); }
-.eyebrow { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--petrol); }
+.eyebrow { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.01em; color: var(--petrol); }
 
 .home-hero { background: var(--surface); border-bottom: 1px solid var(--line); padding-block: clamp(3rem, 7vw, 5.5rem); }
 .home-hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: center; }
