@@ -12,6 +12,8 @@ module.exports = function(eleventyConfig) {
 
   eleventyConfig.addFilter("bySlug", (arr, slug) => (arr || []).find((x) => x.slug === slug));
 
+  eleventyConfig.addGlobalData("build", () => Date.now().toString(36));
+
   eleventyConfig.addFilter("limit", (arr, n) => arr.slice(0, n));
 
   // Yazı yardımcıları: okuma süresi, başlık çapaları, içindekiler
