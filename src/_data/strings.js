@@ -18,17 +18,28 @@ module.exports = {
       back: "Geri:"
     },
     home: {
+      heroEyebrow: "SAP & Microsoft BI",
+      heroTagline: "SAP ve Power BI danışmanıyım. SAP sistemlerindeki veriyi Microsoft Fabric ve Power BI raporlarına taşıyorum.",
+      pillars: [
+        { title: "SAP tarafı", text: "BW/4HANA, Datasphere, HANA, BusinessObjects, Data Services ve SAC üzerinde proje deneyimi." },
+        { title: "Microsoft tarafı", text: "Power BI, Fabric, DAX, RLS ve Azure Synapse ile raporlama ve veri platformu." },
+        { title: "15+ kurumsal müşteri", text: "Türkiye, İsviçre ve Mısır'da üretim, perakende, sağlık ve lojistik şirketleri." }
+      ],
+      servicesSubtitle: "Tek bir rapordan bütün veri platformuna kadar.",
+      clientsSubtitle: "2020'den bu yana birlikte çalıştığım şirketler.",
+      contactCta: "Bir projeniz mi var? Konuşalım.",
+      contactCtaText: "Ne üzerinde çalıştığınızı yazın, bir iş günü içinde dönerim.",
       heroName: "Enes Şaşmaz, veri platformu mühendisi, İstanbul",
       heroTitle: "Kurumsal raporlamayı SAP'den Microsoft Fabric'e taşıyorum, sonra platformu ayakta tutuyorum.",
       heroText: "2020'den beri dokuz sektörde 15'ten fazla kurumla çalıştım. Bir yanda SAP BW, Datasphere ve SAC, diğer yanda Fabric, Power BI ve Snowflake: iki tarafı da modelleyecek kadar iyi tanıyorum.",
       pipelineTitle: "Kaynaktan rapora, çalıştığım araçlar",
       workTitle: "Seçilmiş işler",
       workText: "Hepsi gerçek müşteri projeleri. Tam liste, roller ve tarihlerle Referanslar sayfasında.",
-      servicesTitle: "Ne yapıyorum",
+      servicesTitle: "Hizmetler",
       servicesText: "Tek bir raporla da, bütün platformla da ilgilenebilirim.",
       clientsTitle: "Çalıştığım kurumlar",
       clientsText: "Türkiye, İsviçre ve Mısır'dan üretim, perakende, sağlık, lojistik ve hızlı tüketim şirketleri.",
-      latestPostsTitle: "Yazılar",
+      latestPostsTitle: "Son yazılar",
       contactTitle: "Bir veri platformu ya da geçiş projesi mi var?",
       contactText: "Ne üzerinde çalıştığınızı yazın, bir iş günü içinde dönerim."
     },
@@ -122,17 +133,28 @@ module.exports = {
       back: "Back to"
     },
     home: {
+      heroEyebrow: "SAP & Microsoft BI",
+      heroTagline: "SAP and Power BI consultant. I move data from SAP systems into Microsoft Fabric and Power BI reporting.",
+      pillars: [
+        { title: "SAP side", text: "Project work on BW/4HANA, Datasphere, HANA, BusinessObjects, Data Services and SAC." },
+        { title: "Microsoft side", text: "Reporting and data platforms with Power BI, Fabric, DAX, RLS and Azure Synapse." },
+        { title: "15+ enterprise clients", text: "Manufacturing, retail, healthcare and logistics companies in Türkiye, Switzerland and Egypt." }
+      ],
+      servicesSubtitle: "From a single report to the whole data platform.",
+      clientsSubtitle: "Companies I have worked with since 2020.",
+      contactCta: "Have a project in mind? Let's talk.",
+      contactCtaText: "Tell me what you are working on and I will reply within one working day.",
       heroName: "Enes Şaşmaz, data platform engineer, Istanbul",
       heroTitle: "I move enterprise reporting from SAP to Microsoft Fabric, then keep the platform running.",
       heroText: "Since 2020 I have worked with more than 15 organisations in nine industries. SAP BW, Datasphere and SAC on one side, Fabric, Power BI and Snowflake on the other: I know both well enough to model in either.",
       pipelineTitle: "From source to report, the tools I work with",
       workTitle: "Selected work",
       workText: "All real client projects. The full list, with roles and dates, is on the Clients page.",
-      servicesTitle: "What I do",
+      servicesTitle: "Services",
       servicesText: "I can take on a single report or the whole platform.",
       clientsTitle: "Organisations I have worked with",
       clientsText: "Manufacturing, retail, healthcare, logistics and consumer goods companies from Türkiye, Switzerland and Egypt.",
-      latestPostsTitle: "Writing",
+      latestPostsTitle: "Latest posts",
       contactTitle: "Working on a data platform or a migration?",
       contactText: "Tell me what you are working on and I will reply within one working day."
     },
