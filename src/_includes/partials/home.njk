@@ -17,20 +17,9 @@
   </div>
 </section>
 
-<section class="home-section home-pillars-section">
-  <div class="wrap">
-    <div class="home-pillars">
-      {% for p in s.home.pillars %}
-      <div>
-        <h3>{{ p.title }}</h3>
-        <p>{{ p.text }}</p>
-      </div>
-      {% endfor %}
-    </div>
-  </div>
-</section>
+{% include "partials/pipeline.njk" %}
 
-<section class="home-section home-alt">
+<section class="home-section">
   <div class="wrap">
     <header class="home-title">
       <h2>{{ s.home.servicesTitle }}</h2>
@@ -48,7 +37,7 @@
   </div>
 </section>
 
-<section class="home-section">
+<section class="home-section home-alt">
   <div class="wrap">
     <header class="home-title">
       <h2>{{ s.home.clientsTitle }}</h2>
@@ -64,7 +53,7 @@
 </section>
 
 {% if posts.length %}
-<section class="home-section home-alt">
+<section class="home-section">
   <div class="wrap">
     <header class="home-title">
       <h2>{{ s.home.latestPostsTitle }}</h2>
