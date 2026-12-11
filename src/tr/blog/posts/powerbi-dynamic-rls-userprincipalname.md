@@ -3,7 +3,7 @@ title: "Power BI'da 24 Farklı Role İçin Dynamic RLS — USERPRINCIPALNAME() K
 date: 2026-04-25
 excerpt: "Statik RLS rolleri 24'e çıkınca yönetilemez hale gelir. Tek bir dynamic role ile USERPRINCIPALNAME() üzerinden güvenli ve sürdürülebilir bir yapı nasıl kurulur?"
 trUrl: /tr/blog/powerbi-dynamic-rls-userprincipalname/
-enUrl: /en/blog/
+enUrl: /en/blog/powerbi-dynamic-rls-userprincipalname/
 ---
 
 Power BI'da Row Level Security (RLS) ilk başlarda basittir: 2-3 rol oluşturursun, DAX filtre yazarsın, kullanıcıları workspace'te role atarsın. Ama satış organizasyonu büyüdükçe — 24 farklı bölge yöneticisi, her biri sadece kendi bölgesini görmeli — statik rol yaklaşımı çöker.

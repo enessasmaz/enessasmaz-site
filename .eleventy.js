@@ -15,10 +15,10 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addFilter("limit", (arr, n) => arr.slice(0, n));
 
   eleventyConfig.addCollection("postsTr", (api) =>
-    api.getFilteredByGlob("src/tr/blog/posts/*.md").reverse()
+    api.getFilteredByGlob("src/tr/blog/posts/*.md").sort((a, b) => b.date - a.date)
   );
   eleventyConfig.addCollection("postsEn", (api) =>
-    api.getFilteredByGlob("src/en/blog/posts/*.md").reverse()
+    api.getFilteredByGlob("src/en/blog/posts/*.md").sort((a, b) => b.date - a.date)
   );
 
   return {

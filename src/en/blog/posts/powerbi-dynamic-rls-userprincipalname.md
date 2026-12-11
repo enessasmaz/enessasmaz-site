@@ -3,7 +3,7 @@ title: "Dynamic RLS for 24 Roles in Power BI — USERPRINCIPALNAME() Patterns"
 date: 2026-04-25
 excerpt: "Static RLS roles become unmanageable past a dozen. Here's how a single dynamic role driven by USERPRINCIPALNAME() scales cleanly."
 trUrl: /tr/blog/powerbi-dynamic-rls-userprincipalname/
-enUrl: /en/blog/dynamic-rls-userprincipalname/
+enUrl: /en/blog/powerbi-dynamic-rls-userprincipalname/
 ---
 
 Row Level Security in Power BI is simple at first: a couple of roles, a DAX filter, assignments in the workspace. But once a sales organization scales — 24 regional managers, each restricted to their own region — the static role approach breaks.
