@@ -29,8 +29,9 @@
       </dl>
     </aside>
 
-    <form class="split-body form" name="{{ formName }}" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="{{ page.url }}?success=1">
+    <form class="split-body form js-contact" name="{{ formName }}" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="{{ page.url }}?success=1" data-sending="{{ s.contact.sending }}">
       <p class="form-success" hidden role="status">{{ s.contact.success }}</p>
+      <p class="form-error" hidden role="alert">{{ s.contact.error }} <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
       <input type="hidden" name="form-name" value="{{ formName }}">
       <input type="hidden" name="lang" value="{{ lang }}">
       <p hidden><label>Bot field: <input name="bot-field"></label></p>

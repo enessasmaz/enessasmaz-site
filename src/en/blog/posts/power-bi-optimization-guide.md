@@ -1,6 +1,7 @@
 ---
 title: "A Power BI Optimization Guide for Shared Fabric Capacity"
 date: 2026-12-11
+category: "Fabric · Capacity"
 excerpt: "When the capacity turns red, where do you look first? A step-by-step optimization flow, from reading consumption in Capacity Metrics to semantic models, data loading and report design."
 trUrl: /tr/blog/power-bi-optimizasyon-rehberi/
 enUrl: /en/blog/power-bi-optimization-guide/

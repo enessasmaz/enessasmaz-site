@@ -1,6 +1,7 @@
 ---
 title: "Dynamic RLS for 24 Roles in Power BI — USERPRINCIPALNAME() Patterns"
 date: 2026-04-25
+category: "Power BI · Security"
 excerpt: "Static RLS roles become unmanageable past a dozen. Here's how a single dynamic role driven by USERPRINCIPALNAME() scales cleanly."
 trUrl: /tr/blog/powerbi-dynamic-rls-userprincipalname/
 enUrl: /en/blog/powerbi-dynamic-rls-userprincipalname/

@@ -1,6 +1,6 @@
 {% set s = strings[lang] %}
 {% set posts = collections.postsTr if lang == 'tr' else collections.postsEn %}
-<section class="page-head">
+<section class="page-head blog-head">
   <div class="wrap">
     <h1>{{ s.blog.title }}</h1>
     <p>{{ s.blog.subtitle }}</p>
@@ -10,15 +10,35 @@
 <section class="band band-tight">
   <div class="wrap">
     {% if posts.length %}
-    <ul class="posts posts-page">
-      {% for post in posts %}
-      <li>
-        <h2><a href="{{ post.url }}">{{ post.data.title }}</a></h2>
-        <p class="post-date">{{ post.date | formatDate(lang) }}</p>
-        {% if post.data.excerpt %}<p>{{ post.data.excerpt }}</p>{% endif %}
+    {% set featured = posts[0] %}
+    <article class="post-feature">
+      <div class="post-feature-body">
+        <p class="post-feature-label">{{ s.blog.latest }}{% if featured.data.category %} · {{ featured.data.category }}{% endif %}</p>
+        <h2><a href="{{ featured.url }}">{{ featured.data.title }}</a></h2>
+        {% if featured.data.excerpt %}<p class="post-feature-text">{{ featured.data.excerpt }}</p>{% endif %}
+        <p class="post-feature-meta">{{ featured.date | formatDate(lang) }} · {{ featured.content | readingTime }} {{ s.blog.readingTime }}</p>
+        <p><a class="btn btn-amber" href="{{ featured.url }}" aria-hidden="true" tabindex="-1">{{ s.blog.readPost }} →</a></p>
+      </div>
+      <ol class="post-feature-toc" aria-hidden="true">
+        {% for sec in (featured.content | toc) | limit(6) %}
+        <li>{{ sec.text }}</li>
+        {% endfor %}
+      </ol>
+    </article>
+
+    {% if posts.length > 1 %}
+    <h2 class="blog-section-title">{{ s.blog.allPostsTitle }}</h2>
+    <ul class="post-grid">
+      {% for post in posts %}{% if not loop.first %}
+      <li class="post-card">
+        {% if post.data.category %}<p class="post-cat">{{ post.data.category }}</p>{% endif %}
+        <h3><a href="{{ post.url }}">{{ post.data.title }}</a></h3>
+        {% if post.data.excerpt %}<p class="post-card-text">{{ post.data.excerpt }}</p>{% endif %}
+        <p class="post-card-meta">{{ post.date | formatDate(lang) }} · {{ post.content | readingTime }} {{ s.blog.readingTime }}</p>
       </li>
-      {% endfor %}
+      {% endif %}{% endfor %}
     </ul>
+    {% endif %}
     {% else %}
     <p class="quiet">{{ s.blog.empty }}</p>
     {% endif %}

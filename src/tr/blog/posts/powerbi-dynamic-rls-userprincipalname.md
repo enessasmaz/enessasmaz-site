@@ -1,6 +1,7 @@
 ---
 title: "Power BI'da 24 Farklı Role İçin Dynamic RLS — USERPRINCIPALNAME() Kullanım Kalıpları"
 date: 2026-04-25
+category: "Power BI · Güvenlik"
 excerpt: "Statik RLS rolleri 24'e çıkınca yönetilemez hale gelir. Tek bir dynamic role ile USERPRINCIPALNAME() üzerinden güvenli ve sürdürülebilir bir yapı nasıl kurulur?"
 trUrl: /tr/blog/powerbi-dynamic-rls-userprincipalname/
 enUrl: /en/blog/powerbi-dynamic-rls-userprincipalname/

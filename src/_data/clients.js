@@ -199,7 +199,7 @@ module.exports = [
     name: "Logitrans",
     country: "TR",
     logo: "/assets/img/clients/logitrans.webp",
-    duration: { tr: "01.2021 — 08.2022", en: "01.2021 — 08.2022" },
+    duration: { tr: "09.2020 — 08.2022", en: "09.2020 — 08.2022" },
     role: { tr: "BI Analisti", en: "BI Analyst" },
     project: { tr: "BI Raporları", en: "BI Reports" },
     description: {

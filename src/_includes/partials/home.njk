@@ -1,5 +1,5 @@
 {% set s = strings[lang] %}
-{% include "partials/links.njk" %}
+{% set L = links[lang] %}
 {% set posts = collections.postsTr if lang == 'tr' else collections.postsEn %}
 
 <section class="hero">

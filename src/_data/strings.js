@@ -20,7 +20,7 @@ module.exports = {
     home: {
       heroName: "Enes Şaşmaz, veri platformu mühendisi, İstanbul",
       heroTitle: "Kurumsal raporlamayı SAP'den Microsoft Fabric'e taşıyorum, sonra platformu ayakta tutuyorum.",
-      heroText: "2021'den beri dokuz sektörde 15'ten fazla kurumla çalıştım. Bir yanda SAP BW, Datasphere ve SAC, diğer yanda Fabric, Power BI ve Snowflake: iki tarafı da modelleyecek kadar iyi tanıyorum.",
+      heroText: "2020'den beri dokuz sektörde 15'ten fazla kurumla çalıştım. Bir yanda SAP BW, Datasphere ve SAC, diğer yanda Fabric, Power BI ve Snowflake: iki tarafı da modelleyecek kadar iyi tanıyorum.",
       pipelineTitle: "Kaynaktan rapora, çalıştığım araçlar",
       workTitle: "Seçilmiş işler",
       workText: "Hepsi gerçek müşteri projeleri. Tam liste, roller ve tarihlerle Referanslar sayfasında.",
@@ -35,7 +35,7 @@ module.exports = {
     about: {
       title: "Hakkımda",
       bio: [
-        "İstanbul'da yaşayan bir veri platformu mühendisiyim. 2021'de SQL Server ve SAP BW üzerinde rapor geliştiren bir BI analisti olarak başladım; zamanla katmanlarda aşağı indim: SAP Datasphere ve BW/4HANA'da modelleme, SAP Data Services ve Snowflake ile ETL, son yıllarda da Microsoft Fabric'te lakehouse, warehouse ve semantic model.",
+        "İstanbul'da yaşayan bir veri platformu mühendisiyim. 2020'de SQL Server ve SAP BW üzerinde rapor geliştiren bir BI analisti olarak başladım; zamanla katmanlarda aşağı indim: SAP Datasphere ve BW/4HANA'da modelleme, SAP Data Services ve Snowflake ile ETL, son yıllarda da Microsoft Fabric'te lakehouse, warehouse ve semantic model.",
         "İşimin çoğu iki ekosistemin birleştiği yerde geçiyor. SAP kullanan şirketler raporlarını Power BI'da görmek istiyor; veriyi taşıyacak, modeli yeniden kuracak ve bir rakamın neden değiştiğini finans ekibine anlatacak kadar iki tarafı da biliyorum.",
         "Ocak 2026'dan beri IBSS üzerinden Straumann Group'un Data & Analytics platformunun yöneticisiyim ve uluslararası bir ekiple İngilizce çalışıyorum. Burada iş rapor geliştirmekten çok ortak bir platformu sağlıklı tutmak: kapasite, gateway, erişim, izleme ve bunlarla gelen destek."
       ],
@@ -61,7 +61,7 @@ module.exports = {
     },
     clients: {
       title: "Referanslar",
-      subtitle: "2021'den bu yana çalıştığım kurumlar, yaptığım iş ve rolümle birlikte.",
+      subtitle: "2020'den bu yana çalıştığım kurumlar, yaptığım iş ve rolümle birlikte.",
       client: "Kurum",
       role: "Rol",
       duration: "Dönem",
@@ -78,14 +78,25 @@ module.exports = {
       emailLabel: "E-posta",
       phoneLabel: "Telefon",
       locationLabel: "Konum",
-      success: "Mesajınız iletildi. En kısa sürede dönüş yapacağım."
+      success: "Mesajınız iletildi. En kısa sürede dönüş yapacağım.",
+      sending: "Gönderiliyor…",
+      error: "Mesaj gönderilemedi. Lütfen doğrudan e-posta ile yazın:"
     },
     blog: {
       title: "Blog",
       subtitle: "SAP ve Power BI projelerinden notlar ve çözümler.",
       empty: "Henüz yazı yok.",
       readingTime: "dk okuma",
-      publishedOn: "Yayınlanma"
+      publishedOn: "Yayınlanma",
+      latest: "Son yazı",
+      readPost: "Yazıyı oku",
+      allPostsTitle: "Tüm yazılar",
+      onThisPage: "Bu yazıda",
+      backToTop: "Başa dön",
+      authorRole: "Veri platformu mühendisi. SAP ve Microsoft Fabric projelerinde kurumsal raporlama kuruyor ve işletiyorum.",
+      moreTitle: "Diğer yazılar",
+      ctaTitle: "Benzer bir sorunla mı uğraşıyorsunuz?",
+      ctaText: "Kapasite, model ya da SAP'den Power BI'a geçiş: kısa bir görüşmede nereden başlanacağını birlikte netleştirebiliriz."
     },
     footer: {
       tagline: "Veri platformu mühendisi, İstanbul",
@@ -113,7 +124,7 @@ module.exports = {
     home: {
       heroName: "Enes Şaşmaz, data platform engineer, Istanbul",
       heroTitle: "I move enterprise reporting from SAP to Microsoft Fabric, then keep the platform running.",
-      heroText: "Since 2021 I have worked with more than 15 organisations in nine industries. SAP BW, Datasphere and SAC on one side, Fabric, Power BI and Snowflake on the other: I know both well enough to model in either.",
+      heroText: "Since 2020 I have worked with more than 15 organisations in nine industries. SAP BW, Datasphere and SAC on one side, Fabric, Power BI and Snowflake on the other: I know both well enough to model in either.",
       pipelineTitle: "From source to report, the tools I work with",
       workTitle: "Selected work",
       workText: "All real client projects. The full list, with roles and dates, is on the Clients page.",
@@ -128,7 +139,7 @@ module.exports = {
     about: {
       title: "About",
       bio: [
-        "I am a data platform engineer based in Istanbul. I started in 2021 as a BI analyst building reports on SQL Server and SAP BW, and over time moved down the stack: modelling in SAP Datasphere and BW/4HANA, ETL with SAP Data Services and Snowflake, and in recent years lakehouses, warehouses and semantic models on Microsoft Fabric.",
+        "I am a data platform engineer based in Istanbul. I started in 2020 as a BI analyst building reports on SQL Server and SAP BW, and over time moved down the stack: modelling in SAP Datasphere and BW/4HANA, ETL with SAP Data Services and Snowflake, and in recent years lakehouses, warehouses and semantic models on Microsoft Fabric.",
         "Most of my work sits where the two ecosystems meet. Companies that run SAP want their reporting in Power BI; I know both sides well enough to move the data, rebuild the models and explain to finance why a number changed.",
         "Since January 2026 I have been the platform administrator for Straumann Group's Data & Analytics platform through IBSS, working in English with an international team. There the job is less about building reports and more about keeping a shared platform healthy: capacity, gateways, access, monitoring, and the support that comes with them."
       ],
@@ -154,7 +165,7 @@ module.exports = {
     },
     clients: {
       title: "Clients",
-      subtitle: "The organisations I have worked with since 2021, with the project and my role.",
+      subtitle: "The organisations I have worked with since 2020, with the project and my role.",
       client: "Organisation",
       role: "Role",
       duration: "Period",
@@ -171,14 +182,25 @@ module.exports = {
       emailLabel: "Email",
       phoneLabel: "Phone",
       locationLabel: "Location",
-      success: "Your message has been sent. I will get back to you shortly."
+      success: "Your message has been sent. I will get back to you shortly.",
+      sending: "Sending…",
+      error: "The message could not be sent. Please email me directly:"
     },
     blog: {
       title: "Blog",
       subtitle: "Notes and solutions from SAP and Power BI projects.",
       empty: "No posts yet.",
       readingTime: "min read",
-      publishedOn: "Published on"
+      publishedOn: "Published on",
+      latest: "Latest post",
+      readPost: "Read the post",
+      allPostsTitle: "All posts",
+      onThisPage: "On this page",
+      backToTop: "Back to top",
+      authorRole: "Data platform engineer. I build and run enterprise reporting on SAP and Microsoft Fabric.",
+      moreTitle: "More posts",
+      ctaTitle: "Dealing with something similar?",
+      ctaText: "Capacity, models or moving from SAP to Power BI: a short call is usually enough to agree where to start."
     },
     footer: {
       tagline: "Data platform engineer, Istanbul",

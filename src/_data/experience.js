@@ -29,7 +29,7 @@ module.exports = [
   {
     company: "Logitrans",
     role: { tr: "Veri Analisti", en: "Data Analyst" },
-    period: { tr: "01.2021 — 08.2022", en: "01.2021 — 08.2022" },
+    period: { tr: "09.2020 — 08.2022", en: "09.2020 — 08.2022" },
     summary: {
       tr: "MSSQL Server, Zoho Analytics ve Power BI sistemlerinin sahibi.",
       en: "Owner of the MSSQL Server, Zoho Analytics and Power BI setup."

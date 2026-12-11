@@ -7,25 +7,125 @@
   <meta name="description" content="{{ excerpt or strings[lang].blog.subtitle }}">
 
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  {% if trUrl %}<link rel="alternate" hreflang="tr" href="{{ site.url }}{{ trUrl }}">{% endif %}
+  {% if enUrl %}<link rel="alternate" hreflang="en" href="{{ site.url }}{{ enUrl }}">{% endif %}
   <meta property="og:type" content="article">
   <meta property="og:title" content="{{ title }}">
   <meta property="og:description" content="{{ excerpt or '' }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
   <meta property="og:locale" content="{% if lang == 'tr' %}tr_TR{% else %}en_US{% endif %}">
+  <meta property="article:published_time" content="{{ page.date.toISOString() }}">
+  <meta name="twitter:card" content="summary">
 {% include "partials/head.njk" %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": {{ title | dump | safe }},
+    "description": {{ (excerpt or '') | dump | safe }},
+    "datePublished": "{{ page.date.toISOString() }}",
+    "inLanguage": "{{ lang }}",
+    "author": { "@type": "Person", "name": "{{ site.name }}", "url": "{{ site.url }}" },
+    "mainEntityOfPage": "{{ site.url }}{{ page.url }}"
+  }
+  </script>
 </head>
-<body>
+<body class="is-post">
   <a class="skip" href="#main">{% if lang == 'tr' %}İçeriğe geç{% else %}Skip to content{% endif %}</a>
   {% include "partials/nav.njk" %}
+  <div class="read-progress" aria-hidden="true"><span></span></div>
+
+  {% set s = strings[lang] %}
+  {% set L = links[lang] %}
+  {% set body = content | anchors %}
+  {% set sections = content | toc %}
+  {% set all = collections.postsTr if lang == 'tr' else collections.postsEn %}
 
   <main id="main">
-    <article class="post wrap">
-      <p class="post-back"><a href="/{{ lang }}/blog/">{{ strings[lang].cta.back }} {{ strings[lang].nav.blog }}</a></p>
-      <h1>{{ title }}</h1>
-      <p class="post-date">{{ page.date | formatDate(lang) }}</p>
-      <div class="prose">
-        {{ content | safe }}
+    <header class="post-hero">
+      <div class="wrap post-hero-inner">
+        <nav class="crumbs" aria-label="{% if lang == 'tr' %}Konum{% else %}Breadcrumb{% endif %}">
+          <a href="/{{ lang }}/">{% if lang == 'tr' %}Ana sayfa{% else %}Home{% endif %}</a>
+          <span aria-hidden="true">/</span>
+          <a href="{{ L.blog }}">{{ s.nav.blog }}</a>
+        </nav>
+        {% if category %}<p class="post-cat">{{ category }}</p>{% endif %}
+        <h1>{{ title }}</h1>
+        {% if excerpt %}<p class="post-lede">{{ excerpt }}</p>{% endif %}
+        <div class="post-meta">
+          <span class="avatar" aria-hidden="true">EŞ</span>
+          <span class="post-meta-text">
+            <strong>{{ site.name }}</strong>
+            <span><time datetime="{{ page.date.toISOString() | truncate(10, true, '') }}">{{ page.date | formatDate(lang) }}</time> · {{ content | readingTime }} {{ s.blog.readingTime }}</span>
+          </span>
+        </div>
       </div>
-    </article>
+    </header>
+
+    <div class="wrap post-layout{% if sections.length < 3 %} no-toc{% endif %}">
+      {% if sections.length >= 3 %}
+      <aside class="toc" aria-label="{{ s.blog.onThisPage }}">
+        <details open>
+          <summary>{{ s.blog.onThisPage }}</summary>
+          <ol>
+            {% for sec in sections %}
+            <li><a href="#{{ sec.id }}">{{ sec.text }}</a></li>
+            {% endfor %}
+          </ol>
+        </details>
+        <a class="toc-top" href="#main">↑ {{ s.blog.backToTop }}</a>
+      </aside>
+      {% endif %}
+
+      <article class="post-body">
+        <div class="prose">
+          {{ body | safe }}
+        </div>
+
+        <footer class="author-card">
+          <span class="avatar avatar-lg" aria-hidden="true">EŞ</span>
+          <div>
+            <p class="author-name">{{ site.name }}</p>
+            <p>{{ s.blog.authorRole }}</p>
+            <p class="author-links">
+              <a href="{{ L.about }}">{{ s.nav.about }}</a>
+              {% if site.social.linkedin %}<a href="{{ site.social.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>{% endif %}
+            </p>
+          </div>
+        </footer>
+      </article>
+    </div>
+
+    {% set others = [] %}
+    {% for p in all %}{% if p.url != page.url %}{% set others = (others.push(p), others) %}{% endif %}{% endfor %}
+    {% if others.length %}
+    <section class="band band-more">
+      <div class="wrap">
+        <h2>{{ s.blog.moreTitle }}</h2>
+        <ul class="post-grid">
+          {% for post in others | limit(3) %}
+          <li class="post-card">
+            {% if post.data.category %}<p class="post-cat">{{ post.data.category }}</p>{% endif %}
+            <h3><a href="{{ post.url }}">{{ post.data.title }}</a></h3>
+            {% if post.data.excerpt %}<p class="post-card-text">{{ post.data.excerpt }}</p>{% endif %}
+            <p class="post-card-meta">{{ post.date | formatDate(lang) }} · {{ post.content | readingTime }} {{ s.blog.readingTime }}</p>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </section>
+    {% endif %}
+
+    <section class="band band-contact">
+      <div class="wrap">
+        <h2>{{ s.blog.ctaTitle }}</h2>
+        <p>{{ s.blog.ctaText }}</p>
+        <p class="actions">
+          <a href="{{ L.contact }}" class="btn btn-amber">{{ s.cta.contactMe }}</a>
+          <a href="mailto:{{ site.email }}" class="link-quiet">{{ site.email }}</a>
+        </p>
+      </div>
+    </section>
   </main>
 
   {% include "partials/footer.njk" %}

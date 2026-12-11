@@ -1,6 +1,7 @@
 ---
 title: "Paylaşılan Fabric Kapasitesinde Power BI Optimizasyon Rehberi"
 date: 2026-12-11
+category: "Fabric · Kapasite"
 excerpt: "Kapasite kırmızıya döndüğünde neye bakmalı, nereden başlamalı? Capacity Metrics ile tüketimi okumaktan semantic model, veri yükleme ve rapor tasarımına kadar adım adım bir optimizasyon akışı."
 trUrl: /tr/blog/power-bi-optimizasyon-rehberi/
 enUrl: /en/blog/power-bi-optimization-guide/
